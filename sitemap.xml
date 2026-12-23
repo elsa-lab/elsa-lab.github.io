@@ -1,0 +1,809 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://elsalab.ai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/publications/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/publications/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/publications/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/publications/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/publications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/publications/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/news/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/news/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/news/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/news/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/supercomputing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/supercomputing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/supercomputing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/supercomputing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/supercomputing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/supercomputing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/supercomputing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/showcase/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/showcase/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/showcase/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/showcase/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/showcase/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/about/director/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/director/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/about/director/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/director/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/about/director/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/about/director/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/about/director/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/teaching/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/teaching/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/teaching/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/teaching/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/teaching/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/teaching/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/teaching/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/partnerships/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/partnerships/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/partnerships/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/partnerships/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/partnerships/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/contact/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/contact/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/contact/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/deep-reinforcement-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/deep-reinforcement-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/deep-reinforcement-learning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/deep-reinforcement-learning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/deep-reinforcement-learning/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/robotics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/robotics/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/robotics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/robotics/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/robotics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/robotics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/robotics/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/computer-vision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/computer-vision/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/computer-vision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/computer-vision/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/computer-vision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/computer-vision/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/computer-vision/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/sim-to-real/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/sim-to-real/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/sim-to-real/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/sim-to-real/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/sim-to-real/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/sim-to-real/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/sim-to-real/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/generative-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/generative-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/generative-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/generative-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/generative-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/generative-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/generative-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/language-and-multimodal-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/language-and-multimodal-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/language-and-multimodal-models/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/language-and-multimodal-models/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/language-and-multimodal-models/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/high-performance-computing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/high-performance-computing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/high-performance-computing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/high-performance-computing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/high-performance-computing/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/high-performance-computing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/high-performance-computing/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/research/chip-design-and-eda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/ja/research/chip-design-and-eda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/zh/research/chip-design-and-eda/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://elsalab.ai/ja/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://elsalab.ai/zh/research/chip-design-and-eda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsalab.ai/research/chip-design-and-eda/"/>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-iclr-ermine-neural-differential-scaling-laws/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-iclr-trinity-one-differentiable-physics-training/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-iclr-magpie-memory-augmented-affordance-grounding/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-iclr-memoir-region-level-graph-memory-long-term/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-iclr-case-computerized-adaptive-strength-estimator/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-aaai-fidelity-aware-diffusion-all-in-one-image/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2027-wacv-spatiotemporal-dynamics-aware-industrial-anomaly/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-accv-geoworld-geometry-aware-world-model-robotic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-slt-when-demonstrations-fail-diagnosing-limits/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-neurips-coverage-verified-sparse-attention-closed-loop/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-corl-online-robot-manipulation-error-detection/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-emnlp-mdm-prime-v2-binary-encoding-index-shuffling/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-eccv-inductive-visual-logic-few-shot/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-eccv-fidelity-perception-aware-local-implicit-attention/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-eccv-where-look-matters-learning-influential/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-icpr-fine-grained-alignment-vision-and-language/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-icpr-dynamic-context-adapters-efficiently-infusing/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-icml-lie-we-tell-correcting-euclidean/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-cvpr-landscape-awareness-geometric-view-diffusion-model/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-icra-feasibility-guided-planning-multi-specialized/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-iclr-heterogeneous-agent-q-weighted-policy-optimization/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-qcnc-laurel-logic-dependency-aware-qubit-routing/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2026-asp-dac-efficient-cpu-gpu-collaborative-inference/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-neurips-edeline-enhancing-memory-diffusion-based-world/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-neurips-beyond-masked-unmasked-discrete-diffusion/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-iccv-fross-faster-than-real-time-online-3d-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-iccv-eamamba-efficient-all-around-vision-state/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-mva-parallel-sampling-diffusion-models-so3/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-mva-small-multi-object-tracking-spotting-birds/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-icml-retraining-free-merging-sparse-mixture-of-experts/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-isvlsi-cim-transformer-models-enhancing-large/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-icml-workshop-unbounded-memory-consistent-imagination-unified-world-models/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-icml-workshop-unbounded-memory-consistent-imagination-unified-es-fomo-iii/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-isqed-v-sync-aware-gpu-dvfs-governor-efficient/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-icassp-3d-gaussian-splatting-grouped-uncertainty/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2025-icassp-key-effective-multi-task-learning-separate/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-neurips-maximum-entropy-reinforcement-learning/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-iros-language-guided-pattern-formation-swarm-robotics/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-iros-visual-forecasting-mid-level-representation/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-iros-precise-pick-place-diffusion-networks/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-eccv-reprojection-errors-prompts-efficient-scene/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-t-mrb-cathsim-open-source-simulator-endovascular/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-icml-hgap-boosting-permutation-invariant-permutation/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-icml-expert-proximity-surrogate-rewards-single/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-cvpr-confronting-ambiguity-6d-object-pose/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-cvpr-boosting-flow-based-generative-super-resolution/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-tnnls-composing-synergistic-macro-actions-reinforcement/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-icraw-driveenv-nerf-exploration-nerf-based-autonomous/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-icraw-enhancing-visual-relocalization-dense-scene/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-asp-dac-wer-maximizing-parallelism-irregular-graph/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2024-wacv-progressive-hypothesis-transformer-3d-human/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-neurips-training-energy-based-normalizing-flow/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-acml-learning-terminate-object-navigation/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-tpami-rainbow-uda-combining-domain-adaptive/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-icml-investigating-conservative-property-score-based/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-mva-ensemble-fusion-small-object-detection/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-mva-vitvo-vision-transformer-based-visual/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-mva-small-object-detection-challenge-spotting/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-cvpr-cascaded-local-implicit-transformer/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-cvpr-local-implicit-normalizing-flow-arbitrary-scale/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-jmlr-unified-framework-factorizing-distributional-value/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-asp-dac-colab-collaborative-efficient-processing/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2023-wacv-pixel-wise-prediction-based-visual-odometry/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-bmvc-elda-edges-have-edge-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-tcad-mapping-nearest-neighbor-compliant-quantum/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-eccv-s2f2-single-stage-flow-forecasting-future/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-iros-investigation-factorized-optical-flows-mid-level/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-sasimi-remote-access-tag-array-efficient/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-cvprw-elda-edges-have-edge-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-cvprw-s2f2-single-stage-flow-forecasting-future/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-telo-reusability-transferability-macro-actions/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-iclr-denoising-likelihood-score-matching-conditional/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-gtc-denoising-likelihood-score-matching-conditional/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-gtc-incorporation-displacement-masks-enhancing-optical/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2022-gtc-rainbow-uda-combining-domain-adaptive/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-dac-wip-poster-coffee-cost-efficient-asymmetric-architecture/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-ismir-variable-length-music-score-infilling-xlnet/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-acml-workshop-sim-to-real-virtual-guidance-robot-navigation/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-icml-dfac-framework-factorizing-value-function/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-icml-workshop-mixture-step-returns-bootstrapped-dqn/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-cvprw-rethinking-ensemble-distillation-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-icra-reducing-deployment-time-inference-control-costs/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-aamas-extended-abstract-distributional-perspective-value-function/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-gtc-semantic-segmentation-based-unsupervised-domain/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2021-gtc-distributional-perspective-value-function/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-neurips-workshop-reusability-transferability-macro-actions/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-iros-dynamic-attention-based-visual-odometry/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-ijcai-flow-based-intrinsic-curiosity-module/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-icml-workshop-toward-synergism-macro-action-ensembles/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-cvprw-dynamic-attention-based-visual-odometry/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-cvprw-toward-reasonable-candidate-operation-selection/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2020-gtc-sim-to-real-virtual-guidance-robot-navigation/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-iccd-distributed-scheme-accelerating-semantic-video/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-iccd-wip-poster-decision-network-design-efficient-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-corl-adversarial-active-exploration-inverse-dynamics/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-iclr-workshop-exploration-flow-based-intrinsic-rewards/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-iclr-workshop-self-supervised-method-mapping-instructions-robot/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2019-gtc-adversarial-exploration-strategy-self-supervised/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-neurips-diversity-driven-exploration-strategy-deep/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-eccv-workshop-visual-relationship-prediction-label-clustering/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-ijcai-virtual-to-real-learning-control-visual-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-aamas-deep-policy-inference-q-network-multi-agent/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-cvpr-dynamic-video-segmentation-network/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-iclr-workshop-diversity-driven-exploration-strategy-deep/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-gtc-dynamic-video-segmentation-network/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-gtc-virtual-to-real-learning-control-visual-semantic/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2018-gtc-diversity-driven-exploration-strategy-deep/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2017-iccd-dynamic-deep-neural-network-design/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2015-tvlsi-mcpat-pvt-delay-power-modeling-framework/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2014-tvlsi-fincanon-pvt-aware-integrated-delay-power/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2013-tvlsi-variable-pipeline-stage-router/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2011-dac-cacti-finfet-integrated-delay-power-modeling/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2010-jetc-finfet-based-power-simulator-interconnection/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2009-iccd-finfet-based-dynamic-power-management-on-chip/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2007-jolpe-design-chip-implementation-segment-weighted/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2007-asp-dac-cyclic-cprs-diagnosis-technique-bisted-circuits/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/publications/2005-asscc-segment-weighted-random-bist-swr-bist/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/260225-cvpr-2026/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/260207-iclr-2026/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/251122-scc-2025/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/250922-neurips-2025/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/250903-aspdac-2026/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/250626-iccv-2025/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/250502-icml-2025/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/241223-icassp-2025/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/241011-amd-contest/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/240926-nips-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/240702-eccv-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/240701-iros-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/240502-icml-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/240227-cvpr-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/231029-wacv-2024/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/230922-nips-2023/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/230724-mva-contest/</loc>
+  </url>
+  <url>
+    <loc>https://elsalab.ai/news/230611-tpami-2023/</loc>
+  </url>
+</urlset>
