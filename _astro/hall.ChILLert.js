@@ -1,0 +1,1 @@
+import{t as e}from"./player.BewYFHB2.js";var t=`/_astro/hall-1080.av1.Bx9ii1sJ.mp4`,n=`/_astro/hall-1080.h264._-1mO_to.mp4`,r=`/_astro/hall-720.av1.D-2D2z52.mp4`,i=`/_astro/hall-720.h264.hP8Kjsgj.mp4`,a=`/_astro/hall-phone.av1.D4ldidNO.mp4`,o=`/_astro/hall-phone.h264.DQHNkpor.mp4`,s=s=>e(s,{wide:{av1:t,h264:n},mid:{av1:r,h264:i},phone:{av1:a,h264:o}});export{s as mount};

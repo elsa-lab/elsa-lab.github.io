@@ -1,0 +1,1 @@
+import{t as e}from"./pace.CZKDAirH.js";var t=document.querySelector(`.fx-stage.road`);t&&e(t);

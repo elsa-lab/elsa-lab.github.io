@@ -1,1 +1,0 @@
-import{t as e}from"./player.CD-vZBdv.js";var t=`/_astro/hands-1080.av1.DL6_4dXj.mp4`,n=`/_astro/hands-1080.h264.BalLqw_7.mp4`,r=`/_astro/hands-720.av1.Dsyw-Wvf.mp4`,i=`/_astro/hands-720.h264.BEMo9D_x.mp4`,a=`/_astro/hands-phone.av1.rJ2qe8PQ.mp4`,o=`/_astro/hands-phone.h264.DgI3P494.mp4`,s=s=>e(s,{wide:{av1:t,h264:n},mid:{av1:r,h264:i},phone:{av1:a,h264:o}});export{s as mount};
