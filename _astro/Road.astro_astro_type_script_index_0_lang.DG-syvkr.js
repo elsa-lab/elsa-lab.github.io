@@ -1,0 +1,1 @@
+import{t as e}from"./pace.Ck4wxIly.js";var t=document.querySelector(`.fx-stage.road`);t&&e(t);
