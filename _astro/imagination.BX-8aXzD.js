@@ -1,4 +1,4 @@
-import{r as e}from"./FxSlot.astro_astro_type_script_index_0_lang.QtfthGG6.js";import{o as t}from"./pace.Ck4wxIly.js";var n=`#version 300 es
+import{r as e}from"./FxSlot.astro_astro_type_script_index_0_lang.svM0xyfB.js";import{o as t}from"./pace.Ck4wxIly.js";var n=`#version 300 es
 precision highp float;precision highp int;precision highp sampler2DArray;
 layout(std140) uniform G{
   mat4 VP;
